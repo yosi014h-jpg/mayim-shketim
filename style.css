@@ -1,0 +1,7 @@
+:root{--bg:#FAF6F1;--ink:#2E2230;--muted:#75636F;--plum:#5A3960;--rose:#A84E6D;--line:#E6DAD6}
+@media (prefers-color-scheme:dark){:root{--bg:#16111A;--ink:#F4EBEF;--muted:#B9A8B5;--plum:#CDA6D6;--rose:#E48FAA;--line:#3B3040}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Heebo","Segoe UI",Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:40px 16px 80px}
+h1{color:var(--plum);font-size:40px;margin:0 0 8px}h2{font-size:21px;margin-top:34px}
+a{color:var(--rose)}.muted{color:var(--muted)}table{border-collapse:collapse;width:100%}td,th{border:1px solid var(--line);padding:8px;text-align:right}
+nav{margin:18px 0 30px}nav a{margin-left:18px}
